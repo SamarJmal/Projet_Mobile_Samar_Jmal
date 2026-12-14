@@ -60,8 +60,6 @@ app/src/main/
 
 The loading screen. A vertical `LinearLayout` centers the 💬 logo, the app name, a short tagline, a horizontal `ProgressBar` and a "Loading..." text on the buttermilk background. `SplashActivity` fills the progress bar for about two seconds before opening the main menu.
 
-```
-```
 ### `activity_main.xml`
 **Used by:**
 <img width="841" height="721" alt="XML Layout activity_main" src="https://github.com/user-attachments/assets/5b1d474b-ac15-45f2-95e0-12a0e96ba9e5" />

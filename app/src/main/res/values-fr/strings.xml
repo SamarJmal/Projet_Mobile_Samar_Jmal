@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">TalkTap</string>
+    <string name="tagline">Appuyez sur un bouton, votre téléphone parle pour vous</string>
+    <string name="loading">Chargement...</string>
+    <string name="translate_btn">🌐 Traduire</string>
+    <string name="translating">Traduction en cours... la première fois, Internet est nécessaire</string>
+    <string name="translate_failed">La traduction a échoué. Vérifiez votre connexion Internet et réessayez</string>
+    <string name="hint_translate">Écrivez la phrase dans une langue, puis appuyez sur Traduire pour remplir les autres. Vérifiez le résultat.</string>
+
+
+    <!-- Main menu -->
+    <string name="btn_talk">💬 Parler</string>
+    <string name="btn_emergency">🚨 Urgence</string>
+    <string name="btn_phrases">➕ Mes phrases</string>
+    <string name="btn_settings">⚙️ Paramètres</string>
+
+    <!-- Common -->
+    <string name="back">Retour</string>
+    <string name="save">Enregistrer</string>
+    <string name="saved">Paramètres enregistrés</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Talk -->
+    <string name="talk_title">Appuyez sur une phrase</string>
+    <string name="p_thirsty">J\'ai soif</string>
+    <string name="p_hungry">J\'ai faim</string>
+    <string name="p_bathroom">J\'ai besoin des toilettes</string>
+    <string name="p_help">J\'ai besoin d\'aide</string>
+    <string name="p_pain">J\'ai mal</string>
+    <string name="p_tired">Je suis fatigué</string>
+    <string name="p_yes">Oui</string>
+    <string name="p_no">Non</string>
+    <string name="p_thanks">Merci</string>
+    <string name="p_home">Je veux rentrer à la maison</string>
+    <string name="p_family">Appelez ma famille, s\'il vous plaît</string>
+    <string name="p_hello">Bonjour</string>
+
+    <!-- My phrases -->
+    <string name="phrases_title">Mes phrases</string>
+    <string name="add">Ajouter</string>
+    <string name="emoji_hint">Émoji (facultatif)</string>
+    <string name="phrase_hint">Écrivez votre phrase</string>
+    <string name="hint_delete">Appuyez sur une phrase pour la supprimer</string>
+    <string name="no_phrases">Aucune phrase pour le moment</string>
+    <string name="enter_phrase">Veuillez écrire une phrase</string>
+    <string name="delete_title">Supprimer la phrase</string>
+    <string name="delete_msg">Supprimer %1$s ?</string>
+
+    <!-- Emergency -->
+    <string name="emergency_title">Urgence</string>
+    <string name="call_ambulance">🚑 Appeler une ambulance</string>
+    <string name="call_trusted">📞 Appeler ma personne de confiance</string>
+    <string name="send_sms">✉️ Envoyer un message d\'aide</string>
+    <string name="shout_help">📢 Appeler à l\'aide</string>
+    <string name="contact_info">Personne de confiance : %1$s (%2$s)</string>
+    <string name="no_contact_saved">Aucune personne de confiance enregistrée</string>
+    <string name="no_contact">Ajoutez d\'abord une personne de confiance dans les paramètres</string>
+    <string name="no_app">Aucune application disponible pour cette action</string>
+    <string name="help_sms">J\'ai besoin d\'aide. Appelez-moi ou venez le plus vite possible.</string>
+    <string name="shout_text">À l\'aide ! J\'ai besoin d\'aide ! Appelez une ambulance, s\'il vous plaît !</string>
+
+    <!-- Voice -->
+    <string name="voice_missing">La voix de cette langue n\'est pas installée sur ce téléphone</string>
+    <string name="voice_error">La voix n\'a pas pu démarrer</string>
+    <string name="voice_wait">La voix n\'est pas encore prête, réessayez</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="language">Langue</string>
+    <string name="voice_speed">Vitesse de la voix</string>
+    <string name="slow">Lente</string>
+    <string name="normal">Normale</string>
+    <string name="fast">Rapide</string>
+    <string name="trusted_section">Personne de confiance</string>
+    <string name="name_hint">Nom</string>
+    <string name="phone_hint">Numéro de téléphone</string>
+    <string name="ambulance_section">Numéro de l\'ambulance</string>
+    <string name="ambulance_hint">Numéro de l\'ambulance</string>
+</resources>

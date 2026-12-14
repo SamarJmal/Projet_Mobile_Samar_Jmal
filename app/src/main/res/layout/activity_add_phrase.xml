@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/buttermilk"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/phrases_title"
+        android:textColor="@color/midnight"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edtEmoji"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/emoji_hint"
+        android:inputType="text"
+        android:maxLength="8"
+        android:minHeight="56dp"
+        android:textColor="@color/midnight"
+        android:textColorHint="@color/midnight_soft"
+        android:textSize="22sp" />
+
+    <EditText
+        android:id="@+id/edtEn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="English"
+        android:inputType="textCapSentences"
+        android:minHeight="56dp"
+        android:textColor="@color/midnight"
+        android:textColorHint="@color/midnight_soft"
+        android:textSize="22sp" />
+
+    <EditText
+        android:id="@+id/edtFr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Français"
+        android:inputType="textCapSentences"
+        android:minHeight="56dp"
+        android:textColor="@color/midnight"
+        android:textColorHint="@color/midnight_soft"
+        android:textSize="22sp" />
+
+    <EditText
+        android:id="@+id/edtAr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="العربية"
+        android:inputType="text"
+        android:minHeight="56dp"
+        android:textColor="@color/midnight"
+        android:textColorHint="@color/midnight_soft"
+        android:textSize="22sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/hint_translate"
+        android:textColor="@color/midnight"
+        android:textSize="14sp" />
+
+    <!-- Translate and Add side by side -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnTranslate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="@string/translate_btn"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:text="@string/add"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:text="@string/hint_delete"
+        android:textColor="@color/midnight"
+        android:textSize="16sp" />
+
+    <ListView
+        android:id="@+id/listPhrases"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/midnight_soft"
+        android:dividerHeight="1dp" />
+
+    <TextView
+        android:id="@+id/txtEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/no_phrases"
+        android:textColor="@color/midnight"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/back" />
+</LinearLayout>

@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">TalkTap</string>
+    <string name="tagline">Tap a button, your phone speaks for you</string>
+    <string name="loading">Loading...</string>
+    <string name="translate_btn">🌐 Translate</string>
+    <string name="translating">Translating... the first time needs internet</string>
+    <string name="translate_failed">Translation failed. Check your internet connection and try again</string>
+    <string name="hint_translate">Type the phrase in one language, then press Translate to fill the others. Please check the result.</string>
+
+    <!-- Main menu -->
+    <string name="btn_talk">💬 Talk</string>
+    <string name="btn_emergency">🚨 Emergency</string>
+    <string name="btn_phrases">➕ My phrases</string>
+    <string name="btn_settings">⚙️ Settings</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="saved">Settings saved</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Talk -->
+    <string name="talk_title">Tap a phrase</string>
+    <string name="p_thirsty">I am thirsty</string>
+    <string name="p_hungry">I am hungry</string>
+    <string name="p_bathroom">I need the bathroom</string>
+    <string name="p_help">I need help</string>
+    <string name="p_pain">I am in pain</string>
+    <string name="p_tired">I am tired</string>
+    <string name="p_yes">Yes</string>
+    <string name="p_no">No</string>
+    <string name="p_thanks">Thank you</string>
+    <string name="p_home">I want to go home</string>
+    <string name="p_family">Please call my family</string>
+    <string name="p_hello">Hello</string>
+
+    <!-- My phrases -->
+    <string name="phrases_title">My phrases</string>
+    <string name="add">Add</string>
+    <string name="emoji_hint">Emoji (optional)</string>
+    <string name="phrase_hint">Type your phrase</string>
+    <string name="hint_delete">Tap a phrase to delete it</string>
+    <string name="no_phrases">No phrases yet</string>
+    <string name="enter_phrase">Please type a phrase</string>
+    <string name="delete_title">Delete phrase</string>
+    <string name="delete_msg">Delete %1$s?</string>
+
+    <!-- Emergency -->
+    <string name="emergency_title">Emergency</string>
+    <string name="call_ambulance">🚑 Call an ambulance</string>
+    <string name="call_trusted">📞 Call my trusted person</string>
+    <string name="send_sms">✉️ Send a help message</string>
+    <string name="shout_help">📢 Call out for help</string>
+    <string name="contact_info">Trusted person: %1$s (%2$s)</string>
+    <string name="no_contact_saved">No trusted person saved yet</string>
+    <string name="no_contact">Please add a trusted person in Settings first</string>
+    <string name="no_app">No app found to do this</string>
+    <string name="help_sms">I need help. Please call me or come as soon as possible.</string>
+    <string name="shout_text">Help! I need help! Please call an ambulance!</string>
+
+    <!-- Voice -->
+    <string name="voice_missing">The voice for this language is not installed on this phone</string>
+    <string name="voice_error">The voice could not start</string>
+    <string name="voice_wait">The voice is not ready yet, try again</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="language">Language</string>
+    <string name="voice_speed">Voice speed</string>
+    <string name="slow">Slow</string>
+    <string name="normal">Normal</string>
+    <string name="fast">Fast</string>
+    <string name="trusted_section">Trusted person</string>
+    <string name="name_hint">Name</string>
+    <string name="phone_hint">Phone number</string>
+    <string name="ambulance_section">Ambulance number</string>
+    <string name="ambulance_hint">Ambulance number</string>
+</resources>

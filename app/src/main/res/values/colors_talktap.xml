@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="buttermilk">#FFF2BA</color>
+    <color name="midnight">#0F3C65</color>
+    <color name="midnight_soft">#800F3C65</color>
+    <color name="emergency_red">#B3261E</color>
+</resources>

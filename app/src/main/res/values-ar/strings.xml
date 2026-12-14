@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">TalkTap</string>
+    <string name="tagline">اضغط على زر ليتحدّث الهاتف نيابةً عنك</string>
+    <string name="loading">جارٍ التحميل...</string>
+    <string name="translate_btn">🌐 ترجمة</string>
+    <string name="translating">جارٍ الترجمة... يلزم الإنترنت في المرة الأولى</string>
+    <string name="translate_failed">فشلت الترجمة. تحقق من اتصالك بالإنترنت وحاول مرة أخرى</string>
+    <string name="hint_translate">اكتب العبارة بلغة واحدة ثم اضغط على ترجمة لملء اللغتين الأخريين. يرجى مراجعة النتيجة.</string>
+
+    <!-- Main menu -->
+    <string name="btn_talk">💬 تحدّث</string>
+    <string name="btn_emergency">🚨 طوارئ</string>
+    <string name="btn_phrases">➕ عباراتي</string>
+    <string name="btn_settings">⚙️ الإعدادات</string>
+
+    <!-- Common -->
+    <string name="back">رجوع</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم حفظ الإعدادات</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- Talk -->
+    <string name="talk_title">اضغط على عبارة</string>
+    <string name="p_thirsty">أشعر بالعطش</string>
+    <string name="p_hungry">أشعر بالجوع</string>
+    <string name="p_bathroom">أريد الذهاب إلى الحمّام</string>
+    <string name="p_help">أحتاج إلى مساعدة</string>
+    <string name="p_pain">أشعر بألم</string>
+    <string name="p_tired">أشعر بالتعب</string>
+    <string name="p_yes">نعم</string>
+    <string name="p_no">لا</string>
+    <string name="p_thanks">شكرًا لك</string>
+    <string name="p_home">أريد العودة إلى المنزل</string>
+    <string name="p_family">من فضلك اتصل بعائلتي</string>
+    <string name="p_hello">مرحبًا</string>
+
+    <!-- My phrases -->
+    <string name="phrases_title">عباراتي</string>
+    <string name="add">إضافة</string>
+    <string name="emoji_hint">رمز تعبيري (اختياري)</string>
+    <string name="phrase_hint">اكتب عبارتك</string>
+    <string name="hint_delete">اضغط على عبارة لحذفها</string>
+    <string name="no_phrases">لا توجد عبارات بعد</string>
+    <string name="enter_phrase">الرجاء كتابة عبارة</string>
+    <string name="delete_title">حذف العبارة</string>
+    <string name="delete_msg">هل تريد حذف %1$s؟</string>
+
+    <!-- Emergency -->
+    <string name="emergency_title">طوارئ</string>
+    <string name="call_ambulance">🚑 اتصل بالإسعاف</string>
+    <string name="call_trusted">📞 اتصل بالشخص الموثوق</string>
+    <string name="send_sms">✉️ أرسل رسالة طلب مساعدة</string>
+    <string name="shout_help">📢 اطلب النجدة بالصوت</string>
+    <string name="contact_info">الشخص الموثوق: %1$s (%2$s)</string>
+    <string name="no_contact_saved">لم يتم حفظ شخص موثوق بعد</string>
+    <string name="no_contact">أضف شخصًا موثوقًا في الإعدادات أولًا</string>
+    <string name="no_app">لا يوجد تطبيق لتنفيذ هذا الإجراء</string>
+    <string name="help_sms">أحتاج إلى مساعدة. اتصل بي أو تعال بأسرع وقت ممكن.</string>
+    <string name="shout_text">النجدة! أحتاج إلى مساعدة! من فضلكم اتصلوا بالإسعاف!</string>
+
+    <!-- Voice -->
+    <string name="voice_missing">صوت هذه اللغة غير مثبّت على هذا الهاتف</string>
+    <string name="voice_error">تعذّر تشغيل الصوت</string>
+    <string name="voice_wait">الصوت غير جاهز بعد، حاول مرة أخرى</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="voice_speed">سرعة الصوت</string>
+    <string name="slow">بطيئة</string>
+    <string name="normal">عادية</string>
+    <string name="fast">سريعة</string>
+    <string name="trusted_section">الشخص الموثوق</string>
+    <string name="name_hint">الاسم</string>
+    <string name="phone_hint">رقم الهاتف</string>
+    <string name="ambulance_section">رقم الإسعاف</string>
+    <string name="ambulance_hint">رقم الإسعاف</string>
+</resources>
